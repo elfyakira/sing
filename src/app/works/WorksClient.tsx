@@ -186,6 +186,13 @@ const works: WorkItem[] = [
     video: "/videos/nakane_pv.mp4",
   },
   {
+    id: "pv-yamamoto",
+    category: "pv",
+    title: "山本電設株式会社 様",
+    description: "採用PV",
+    video: "https://assets.singgroup.biz/pv/yamamoto_recruit.mp4",
+  },
+  {
     id: "pv-01",
     category: "pv",
     title: "株式会社竹内金型製作所 様",
