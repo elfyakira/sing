@@ -7,6 +7,13 @@ import PageHeader from "@/components/PageHeader";
 
 const allNews: { date: string; category: string; title: string; thumbnail?: string; thumbnailPosition?: string; slug: string }[] = [
   {
+    date: "2026-12-17",
+    category: "取り組み",
+    title: "NPO法人つむぐ様へ、お野菜を寄付しました",
+    thumbnail: "/images/news/thumb/tsumugi-vegetable-donation.jpg",
+    slug: "tsumugi-vegetable-donation",
+  },
+  {
     date: "2026-11-17",
     category: "ブログ",
     title: "【出会いに感謝】株式会社Will Heartの田中涼子様と春日井のつながりを発信！",

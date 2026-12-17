@@ -9,6 +9,92 @@ const articles: Record<
   string,
   { date: string; category: string; title: string; thumbnail: string; thumbnailPosition?: string; body: React.ReactNode }
 > = {
+  "tsumugi-vegetable-donation": {
+    date: "2026-12-17",
+    category: "取り組み",
+    title: "NPO法人つむぐ様へ、お野菜を寄付しました",
+    thumbnail: "/images/news/thumb/tsumugi-vegetable-donation.jpg",
+    body: (
+      <>
+        <p>
+          このたび株式会社Singは、大根・じゃがいも・ロメインレタスをNPO法人つむぐ様へ寄付させていただきました。
+        </p>
+
+        <p>
+          これらのお野菜は、noridaGARDEN&amp;Co.さんの畑で育ちました。Singもここで畑をお借りして、お野菜づくりに関わらせてもらっています。
+        </p>
+
+        <div className="article-gallery article-gallery--pair">
+          <div className="article-image">
+            <Image
+              src="/images/news/tsumugi-daikon.jpg"
+              alt="収穫したての大根"
+              width={1206}
+              height={904}
+              sizes="(max-width: 780px) 50vw, 390px"
+              style={{ width: "100%", height: "auto" }}
+            />
+          </div>
+          <div className="article-image">
+            <Image
+              src="/images/news/tsumugi-potato.jpg"
+              alt="ころんと実ったじゃがいも"
+              width={1206}
+              height={904}
+              sizes="(max-width: 780px) 50vw, 390px"
+              style={{ width: "100%", height: "auto" }}
+            />
+          </div>
+        </div>
+
+        <p>
+          noridaGARDEN&amp;Co.さんは「農業を、ツールに。」を掲げ、企業向けに畑を使ったさまざまな活動を手がけています。
+        </p>
+        <ul>
+          <li>社員同士の交流や福利厚生：収穫体験や、社員の家族も参加できるイベント</li>
+          <li>地域とのつながり：マルシェの開催や、収穫したお野菜の寄付</li>
+          <li>会社の発信：畑での活動をそのままSNSや採用広報の材料にできる</li>
+        </ul>
+        <p>
+          畑の使い方はアイデア次第で無限大です。「こんなことできるかな？」という思いつきから、その会社らしい活用法を一緒に形にしてくれるのも魅力です。
+        </p>
+        <p>
+          土づくりや水やりなど毎日の手入れは、すべてお任せできます。そのため、収穫やイベントのときに気軽に足を運ぶだけで、旬のお野菜がしっかり育ちます。今回の大根やじゃがいもも、丁寧に育てていただいたおかげで、立派に実りました。
+        </p>
+
+        <div className="article-gallery">
+          <div className="article-image">
+            <Image
+              src="/images/news/tsumugi-box.jpg"
+              alt="ロメインレタスと大根を箱に詰めて"
+              width={1206}
+              height={904}
+              sizes="(max-width: 780px) 100vw, 780px"
+              style={{ width: "100%", height: "auto" }}
+            />
+          </div>
+        </div>
+
+        <h3>■畑から、地域の食卓へ</h3>
+        <p>
+          大切にされているのは、畑を通じて「人と、企業と、地域をつなぐ」こと。Singも収穫したお野菜を地域に届けたいと考え、今回つむぐ様へお渡しすることにしました。地域の方々の食卓に少しでも役立てていただければうれしいです。
+        </p>
+        <p>NPO法人つむぐ様、受け取っていただきありがとうございました。</p>
+
+        <h3>■畑を活用してみたい企業の方へ</h3>
+        <p>
+          会社の目的に合わせて、畑の使い方を一緒に考えてもらえます。最初の相談は無料です。
+        </p>
+        <p>
+          【noridaGARDEN&amp;Co.】
+          <br />
+          <a href="https://noridagardenco.com/" target="_blank" rel="noopener noreferrer">
+            https://noridagardenco.com/
+          </a>
+        </p>
+      </>
+    ),
+  },
   "will-heart": {
     date: "2026-11-17",
     category: "ブログ",
@@ -1253,6 +1339,10 @@ export default function ArticleClient({ slug }: { slug: string }) {
           grid-template-columns: 1fr;
           gap: 20px;
           margin: 32px 0 40px;
+        }
+        .article-body .article-gallery--pair {
+          grid-template-columns: 1fr 1fr;
+          gap: 12px;
         }
         .article-body .article-image {
           border-radius: 8px;
