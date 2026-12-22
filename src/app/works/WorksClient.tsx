@@ -129,6 +129,38 @@ const works: WorkItem[] = [
     image: "/images/works/tn-seisakusho.webp",
     url: "https://tn-seisakusho.com/",
   },
+  {
+    id: "hp-08",
+    category: "hp",
+    title: "月刊Sing春日井（一般社団法人春日井つながる未来協会 様）",
+    description: "",
+    image: "/images/works/gekkan-sing-kasugai.webp",
+    url: "https://magazine.tsunamira.group/",
+  },
+  {
+    id: "hp-09",
+    category: "hp",
+    title: "一般社団法人春日井つながる未来協会 様",
+    description: "",
+    image: "/images/works/tsunamira.webp",
+    url: "https://tsunamira.group/",
+  },
+  {
+    id: "hp-10",
+    category: "hp",
+    title: "一般社団法人ゆめスタパートナーズ 様",
+    description: "",
+    image: "/images/works/yumesuta-partners.webp",
+    url: "https://yumesuta-partners.com/",
+  },
+  {
+    id: "hp-11",
+    category: "hp",
+    title: "noridaGARDEN&Co. 様",
+    description: "",
+    image: "/images/works/noridagarden.webp",
+    url: "https://noridagardenco.com/",
+  },
   // LP制作
   {
     id: "lp-01",
@@ -227,6 +259,13 @@ const works: WorkItem[] = [
     description: "",
     video: "/videos/bihoku_pv.mp4",
   },
+  {
+    id: "pv-06",
+    category: "pv",
+    title: "株式会社Bizreaメディア 代表取締役 笠本政満 様",
+    description: "",
+    video: "https://assets.singgroup.biz/pv/bizrea_media_kasamoto_pv.mp4",
+  },
   // アニメ動画制作
   {
     id: "animation-01",
@@ -255,6 +294,13 @@ const works: WorkItem[] = [
     title: "株式会社Singホールディングス アニメPV",
     description: "",
     video: "https://assets.singgroup.biz/pv/singhd_anime.mp4",
+  },
+  {
+    id: "animation-05",
+    category: "animation",
+    title: "名古屋パイプ株式会社 様",
+    description: "",
+    video: "https://assets.singgroup.biz/pv/nagoya-pipe-recruit-anime-pv_light.mp4",
   },
 ];
 
