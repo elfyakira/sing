@@ -266,6 +266,20 @@ const works: WorkItem[] = [
     description: "",
     video: "https://assets.singgroup.biz/pv/bizrea_media_kasamoto_pv.mp4",
   },
+  {
+    id: "pv-07",
+    category: "pv",
+    title: "一榮工業株式会社 様（ロング）",
+    description: "",
+    video: "https://assets.singgroup.biz/pv/ichiei_kogyo_long.mp4",
+  },
+  {
+    id: "pv-08",
+    category: "pv",
+    title: "一榮工業株式会社 様（ショート）",
+    description: "",
+    video: "https://assets.singgroup.biz/pv/ichiei_kogyo_short.mp4",
+  },
   // アニメ動画制作
   {
     id: "animation-01",
